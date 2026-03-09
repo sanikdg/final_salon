@@ -1,0 +1,335 @@
+.daily-reports-page {
+  padding: 2rem;
+  min-height: 100vh;
+}
+
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.page-header h1 {
+  font-size: 2rem;
+  color: #2c3e50;
+  margin: 0;
+}
+
+.date-picker-container {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.date-picker-container label {
+  font-weight: 500;
+  color: #2c3e50;
+  font-size: 0.95rem;
+}
+
+.date-picker {
+  padding: 0.5rem 0.75rem;
+  border: 2px solid #e0e0e0;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-family: inherit;
+  cursor: pointer;
+  transition: border-color 0.3s ease;
+}
+
+.date-picker:focus {
+  outline: none;
+  border-color: #d4a574;
+}
+
+/* Bill Actions */
+.bill-actions {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  margin: 0;
+}
+
+.btn-view {
+  background-color: #6c757d;
+  color: white;
+  font-size: 12px;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: all 0.3s ease;
+}
+
+.btn-view:hover {
+  background-color: #5a6268;
+  transform: translateY(-1px);
+}
+
+/* Actions Cell */
+.actions-cell {
+  text-align: center;
+}
+
+/* Loading Spinner */
+.loading-spinner {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  border: 2px solid #f3f3f3;
+  border-top: 2px solid #333;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .daily-reports-page {
+    padding: 1rem;
+  }
+  
+  .page-header {
+    flex-direction: column;
+    align-items: stretch;
+    text-align: center;
+  }
+}
+
+.loading {
+  text-align: center;
+  padding: 4rem;
+  font-size: 1.2rem;
+  color: #7f8c8d;
+}
+
+.alert {
+  padding: 1rem;
+  border-radius: 6px;
+  margin-bottom: 1.5rem;
+}
+
+.alert-error {
+  background-color: #fee;
+  color: #c33;
+  border: 1px solid #fcc;
+}
+
+.reports-content {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.report-section {
+  background: white;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.report-section h2 {
+  font-size: 1.5rem;
+  color: #2c3e50;
+  margin: 0 0 1.5rem 0;
+  padding-bottom: 0.75rem;
+  border-bottom: 2px solid #e0e0e0;
+}
+
+.empty-state {
+  padding: 3rem;
+  text-align: center;
+  color: #7f8c8d;
+  font-size: 1.1rem;
+}
+
+.table-container {
+  overflow-x: auto;
+  margin-bottom: 1.5rem;
+}
+
+.bills-table,
+.employee-summary-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.bills-table thead,
+.employee-summary-table thead {
+  background-color: #f8f9fa;
+}
+
+.bills-table th,
+.employee-summary-table th {
+  padding: 1rem;
+  text-align: left;
+  font-weight: 600;
+  color: #2c3e50;
+  font-size: 0.95rem;
+  border-bottom: 2px solid #e0e0e0;
+}
+
+.bills-table td,
+.employee-summary-table td {
+  padding: 1rem;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.bills-table tbody tr:hover,
+.employee-summary-table tbody tr:hover {
+  background-color: #f8f9fa;
+}
+
+.bills-table tbody tr:last-child td,
+.employee-summary-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.customer-name,
+.employee-name {
+  font-weight: 500;
+  color: #2c3e50;
+}
+
+.services-cell {
+  max-width: 400px;
+  font-size: 0.9rem;
+  color: #555;
+  line-height: 1.5;
+}
+
+.payment-badge {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.payment-badge.cash {
+  background-color: #e8f5e9;
+  color: #2e7d32;
+}
+
+.payment-badge.upi {
+  background-color: #e3f2fd;
+  color: #1565c0;
+}
+
+.amount-cell {
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.text-center {
+  text-align: center;
+}
+
+/* Summary Cards */
+.summary-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.summary-card {
+  background: linear-gradient(135deg, #f5e6d3 0%, #e8d5c4 100%);
+  padding: 1.5rem;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.summary-card-label {
+  font-size: 0.9rem;
+  color: #7f8c8d;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+}
+
+.summary-card-value {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #2c3e50;
+}
+
+/* Employee Summary Table Footer */
+.employee-summary-table tfoot {
+  background-color: #f8f9fa;
+  font-weight: 600;
+}
+
+.employee-summary-table tfoot td {
+  padding: 1rem;
+  border-top: 2px solid #e0e0e0;
+}
+
+.total-label {
+  text-align: right;
+  padding-right: 1rem;
+  color: #2c3e50;
+}
+
+.total-amount {
+  color: #d4a574;
+  font-size: 1.1rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .daily-reports-page {
+    padding: 1rem;
+  }
+
+  .page-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .date-picker-container {
+    width: 100%;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .date-picker {
+    width: 100%;
+  }
+
+  .report-section {
+    padding: 1.5rem;
+  }
+
+  .bills-table,
+  .employee-summary-table {
+    font-size: 0.85rem;
+  }
+
+  .bills-table th,
+  .bills-table td,
+  .employee-summary-table th,
+  .employee-summary-table td {
+    padding: 0.75rem 0.5rem;
+  }
+
+  .services-cell {
+    max-width: 200px;
+    font-size: 0.8rem;
+  }
+
+  .summary-cards {
+    grid-template-columns: 1fr;
+  }
+}

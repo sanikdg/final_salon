@@ -1,0 +1,53 @@
+/* Specific adjustments for Packages page that augment the AdminServices.css constraints */
+
+.package-select-services {
+    height: 120px !important;
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+    padding: 0.5rem;
+    border-radius: 4px;
+    width: 100%;
+    font-family: inherit;
+    color: var(--text-color);
+}
+
+.package-select-services option {
+    padding: 0.3rem 0.5rem;
+    border-radius: 4px;
+}
+
+.package-select-services option:checked {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+.calculated-disabled-input {
+    background-color: rgba(0, 0, 0, 0.05);
+    font-weight: bold;
+    opacity: 0.8;
+}
+
+.whatsapp-checkbox {
+    margin-left: 20px;
+    color: #25D366;
+    /* WhatsApp brand color conceptually */
+    font-weight: 500;
+}
+
+.status-options {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    border-top: 1px dashed var(--border-color);
+    padding-top: 1rem;
+    margin-top: 1rem;
+}
+
+.pkg-inactive td {
+    opacity: 0.6;
+}
+
+.btn-status-toggle:hover {
+    filter: brightness(0.95);
+    transform: translateY(-1px);
+}

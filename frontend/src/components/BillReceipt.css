@@ -1,0 +1,136 @@
+/* Bill Receipt Styles */
+.bill-receipt {
+  width: 100%;
+  max-width: 400px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: white;
+  font-family: 'Arial', sans-serif;
+  font-size: 14px;
+  line-height: 1.4;
+  color: #333;
+}
+
+/* Print-specific styles */
+@media print {
+  .bill-receipt {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 15px;
+    box-shadow: none;
+    border: none;
+  }
+
+  /* Hide all elements except the receipt when printing */
+  body * {
+    visibility: hidden;
+  }
+
+  .bill-receipt,
+  .bill-receipt * {
+    visibility: visible;
+  }
+
+  .bill-receipt {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+  }
+
+  /* Hide buttons during print */
+  .no-print {
+    display: none !important;
+  }
+
+  /* Ensure proper page breaks */
+  .bill-receipt {
+    page-break-inside: avoid;
+    page-break-after: always;
+  }
+}
+
+/* Button styles for print/PDF actions */
+.bill-actions {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin: 20px 0;
+  flex-wrap: wrap;
+}
+
+.btn-print,
+.btn-pdf {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.btn-print {
+  background-color: #007bff;
+  color: white;
+}
+
+.btn-print:hover {
+  background-color: #0056b3;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 123, 255, 0.3);
+}
+
+.btn-pdf {
+  background-color: #28a745;
+  color: white;
+}
+
+.btn-pdf:hover {
+  background-color: #1e7e34;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(40, 167, 69, 0.3);
+}
+
+.btn-print:disabled,
+.btn-pdf:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+/* Loading spinner */
+.loading-spinner {
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  border: 2px solid #f3f3f3;
+  border-top: 2px solid #333;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .bill-actions {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .btn-print,
+  .btn-pdf {
+    width: 200px;
+    justify-content: center;
+  }
+}

@@ -27,8 +27,8 @@ const About = () => {
       <section className="premium-hero">
         <div className="hero-overlay"></div>
         <div className="hero-content fade-up">
-          <h1 className="glowing-text">Sarathe International Parlour</h1>
-          <p className="hero-tagline">Redefining Elegance & Grooming</p>
+          <h1 className="glowing-text">Glamour Beauty Parlour</h1>
+          <p className="hero-tagline">Your Destination for Professional Beauty Services</p>
           <div className="hero-divider"></div>
         </div>
       </section>
@@ -36,36 +36,36 @@ const About = () => {
       {/* Story Section */}
       <section className="premium-story">
         <div className="story-container fade-up">
-          <h2 className="section-heading">Our Legacy</h2>
+          <h2 className="section-heading">Our Story</h2>
           <p className="story-paragraph">
-            Welcome to a sanctuary of style and sophistication. At Sarathhe International Parlour, we believe that beauty is an art form. Our legacy is built on providing an unparalleled grooming experience, blending classic techniques with contemporary flair. Step into luxury and let us craft your signature look.
+            Our beauty salon was founded with a simple goal — to help every client feel confident, beautiful, and relaxed. With years of experience in professional beauty services, our team focuses on delivering high-quality treatments in a welcoming and comfortable environment. We believe beauty is not just about appearance but also about confidence and self-care.
           </p>
         </div>
       </section>
 
       {/* Philosophy Section */}
       <section className="premium-philosophy fade-up">
-        <h2 className="section-heading">The Sarathhe Experience</h2>
+        <h2 className="section-heading">Our Beauty Experts</h2>
         <div className="philosophy-grid">
           <div className="philosophy-card glass-panel">
             <div className="card-icon">✧</div>
-            <h3>Master Artisans</h3>
-            <p>Our stylists are industry veterans, continuously mastering the latest global trends and timeless classics.</p>
+            <h3>Senior Hair Stylist</h3>
+            <p>Our talented team of beauty professionals specializes in hairstyling, skincare, and makeup artistry. Each member is dedicated to providing personalized beauty experiences tailored to every client.</p>
           </div>
           <div className="philosophy-card glass-panel">
             <div className="card-icon">✦</div>
-            <h3>Luxury Products</h3>
-            <p>We exclusively use premium, salon-grade products designed to nourish, protect, and enhance your natural beauty.</p>
+            <h3>Professional Makeup Artist</h3>
+            <p>Expert in bridal and event makeup with a focus on natural elegance. Each member of our team is dedicated to providing personalized beauty experiences tailored to every client.</p>
           </div>
           <div className="philosophy-card glass-panel">
             <div className="card-icon">❂</div>
-            <h3>Impeccable Hygiene</h3>
-            <p>Your well-being is our priority. We maintain pristine environments with rigorous sterilization protocols.</p>
+            <h3>Skincare Specialist</h3>
+            <p>Professional skincare treatments for healthy and radiant skin. Each member of our team is dedicated to providing personalized beauty experiences tailored to every client.</p>
           </div>
           <div className="philosophy-card glass-panel">
             <div className="card-icon">♔</div>
-            <h3>Bespoke Care</h3>
-            <p>Every client is unique. We provide tailored consultations to ensure outcomes that exceed expectations.</p>
+            <h3>Beauty Consultant</h3>
+            <p>Personalized beauty consultations to ensure outcomes that exceed expectations. Each member of our team is dedicated to providing personalized beauty experiences tailored to every client.</p>
           </div>
         </div>
       </section>
@@ -73,7 +73,8 @@ const About = () => {
       {/* Visual Break */}
       <section className="premium-visual fade-up">
         <div className="visual-banner">
-          <h2 className="visual-text">Where Every Detail Matters</h2>
+          <h2 className="visual-text">Our Vision</h2>
+          <p style={{ color: '#fff', fontSize: '1.2rem', marginBottom: '2rem' }}>Our vision is to create a space where beauty, relaxation, and confidence come together to deliver an unforgettable salon experience.</p>
           <button className="gold-btn">Discover Our Services</button>
         </div>
       </section>

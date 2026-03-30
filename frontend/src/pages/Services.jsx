@@ -1,140 +1,51 @@
 import './Services.css'
 
 const Services = () => {
-  // Salon services data with categories
   const servicesData = [
-    // Hair Services
     {
       id: 1,
-      name: 'Haircut',
+      name: 'Hair Styling',
       price: '₹120',
       category: 'hair',
-      icon: '✂️',
-      description: 'Professional haircut and styling'
+      description: 'Modern hairstyles, haircuts, and styling tailored to your personality and events.'
     },
     {
       id: 2,
-      name: 'Hair Wash',
-      price: '₹80',
-      category: 'hair',
-      icon: '🚿',
-      description: 'Deep cleansing and conditioning'
+      name: 'Bridal Makeup',
+      price: '₹500',
+      category: 'makeup',
+      description: 'Professional bridal makeup designed to make you shine on your special day.'
     },
-    
-    // Skin Services
     {
       id: 3,
-      name: 'Facial',
-      price: 'Starts from ₹150',
-      category: 'skin',
-      icon: '💆',
-      description: 'Gold, Diamond, Fruit, Insta, Oxy facials available'
+      name: 'Hair Coloring',
+      price: '₹300',
+      category: 'hair',
+      description: 'Stylish hair coloring techniques that enhance your look and style.'
     },
     {
       id: 4,
-      name: 'Botox',
-      price: '₹800',
+      name: 'Facial Treatments',
+      price: '₹150',
       category: 'skin',
-      icon: '💉',
-      description: 'Anti-aging treatments'
+      description: 'Relaxing facial treatments that cleanse, hydrate, and rejuvenate your skin.'
     },
     {
       id: 5,
-      name: 'Nanoplastia',
-      price: '₹600',
-      category: 'skin',
-      icon: '✨',
-      description: 'Non-surgical facial rejuvenation'
+      name: 'Manicure and Pedicure',
+      price: '₹200',
+      category: 'nails',
+      description: 'Professional nail care services for healthy and beautiful hands and feet.'
     },
     {
       id: 6,
-      name: 'Smoothening',
-      price: '₹500',
-      category: 'skin',
-      icon: '🌟',
-      description: 'Skin smoothening treatments'
-    },
-    
-    // Waxing Services
-    {
-      id: 7,
-      name: 'Hand Wax',
-      price: '₹100',
-      category: 'waxing',
-      icon: '🤚',
-      description: 'Professional hand waxing'
-    },
-    {
-      id: 8,
-      name: 'Underarms Wax',
-      price: '₹150',
-      category: 'waxing',
-      icon: '🦾',
-      description: 'Underarm waxing services'
-    },
-    {
-      id: 9,
-      name: 'Leg Wax',
-      price: '₹200',
-      category: 'waxing',
-      icon: '🦵',
-      description: 'Full leg waxing'
-    },
-    {
-      id: 10,
-      name: 'Eyebrows',
-      price: '₹60',
-      category: 'waxing',
-      icon: '👁',
-      description: 'Eyebrow shaping and waxing'
-    },
-    
-    // Body Services
-    {
-      id: 11,
-      name: 'Massage',
-      price: '₹300',
-      category: 'body',
-      icon: '💆',
-      description: 'Relaxing body massage'
-    },
-    {
-      id: 12,
-      name: 'Body Services',
-      price: 'Starts from ₹400',
-      category: 'body',
-      icon: '🧖',
-      description: 'Complete body treatments'
-    },
-    
-    // Additional Services
-    {
-      id: 13,
-      name: 'Pedicure',
+      name: 'Skin Care Treatments',
       price: '₹180',
-      category: 'additional',
-      icon: '🦶',
-      description: 'Foot care and pedicure'
-    },
-    {
-      id: 14,
-      name: 'Shaving',
-      price: '₹80',
-      category: 'additional',
-      icon: '🪒',
-      description: 'Traditional and modern shaving'
-    },
-    {
-      id: 15,
-      name: 'Bleach',
-      price: '₹150',
-      category: 'additional',
-      icon: '🧴',
-      description: 'Hair bleaching services'
+      category: 'skin',
+      description: 'Advanced skincare treatments designed to restore and maintain glowing skin.'
     }
   ]
 
-  // Group services by category
   const groupedServices = servicesData.reduce((acc, service) => {
     if (!acc[service.category]) {
       acc[service.category] = []
@@ -145,59 +56,46 @@ const Services = () => {
 
   const categoryTitles = {
     hair: 'Hair Services',
-    skin: 'Skin Services', 
-    waxing: 'Waxing Services',
-    body: 'Body Services',
-    additional: 'Additional Services'
-  }
-
-  const categoryColors = {
-    hair: '#d4a574',
-    skin: '#e91e63',
-    waxing: '#ff9800',
-    body: '#9c27b0',
-    additional: '#607d8b'
+    makeup: 'Makeup Services',
+    skin: 'Skin Care',
+    nails: 'Nails & Pedicure'
   }
 
   return (
     <div className="services-page">
-      <div className="container">
-        <div className="page-header">
-          <h1>Our Services</h1>
-          <p>Discover our premium salon services designed to enhance your beauty and wellness</p>
+      <div className="services-hero">
+        <div className="container">
+          <h1>Our Premium Services</h1>
+          <p>Discover our exclusive beauty treatments designed to enhance your natural beauty</p>
         </div>
+      </div>
 
-        <div className="services-content">
-          {Object.entries(groupedServices).map(([category, services]) => (
-            <div key={category} className="service-category">
-              <div className="category-header" style={{ backgroundColor: categoryColors[category] }}>
-                <h2>{categoryTitles[category]}</h2>
-              </div>
-              
-              <div className="services-grid">
-                {services.map((service) => (
-                  <div key={service.id} className="service-card">
-                    <div className="service-icon">
-                      {service.icon}
-                    </div>
-                    
+      <div className="container services-container">
+        {Object.entries(groupedServices).map(([category, services]) => (
+          <section key={category} className="service-category">
+            <div className="category-header">
+              <h2>{categoryTitles[category]}</h2>
+              <div className="category-line"></div>
+            </div>
+
+            <div className="services-grid">
+              {services.map((service) => (
+                <div key={service.id} className="service-card">
+                  <div className="service-inner">
                     <div className="service-content">
                       <h3 className="service-name">{service.name}</h3>
                       <p className="service-description">{service.description}</p>
-                      <div className="service-price">{service.price}</div>
-                    </div>
-                    
-                    <div className="service-overlay">
-                      <div className="overlay-content">
-                        <span>Professional Service</span>
+                      <div className="service-footer">
+                        <span className="service-price">{service.price}</span>
+                        <button className="btn-book">Book Now</button>
                       </div>
                     </div>
                   </div>
-                ))}
-              </div>
+                </div>
+              ))}
             </div>
-          ))}
-        </div>
+          </section>
+        ))}
       </div>
     </div>
   )
